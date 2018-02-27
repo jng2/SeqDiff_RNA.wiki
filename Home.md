@@ -29,7 +29,7 @@ Statistical test results from differential expression analysis and explanation o
 
 | Week | Notable Happenings | Jeff | Paulina | Ian |
 | --- | --- | --- | --- | --- |
-| Feb 30 & Mar 1 | repository check Mar 1 | work on wiki, email Dr. Cavanaugh | work on wiki | work on wiki |
+| Feb 27 & Mar 1 |meet with Dr. Cavanaugh 1pm Feb 28 repository check Mar 1 | work on wiki, email Dr. Cavanaugh | work on wiki | work on wiki |
 | Mar 6 & 8 | spring break | | | |
 | Mar 13 & 15 | initial group presentation | do stuff | do other stuff | make things |
 | Mar 20 & 22 | repository check Mar 20 | | | |
