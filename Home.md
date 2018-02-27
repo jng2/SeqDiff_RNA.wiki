@@ -21,6 +21,7 @@ Statistical test results from differential expression analysis and explanation o
 
 **Pipeline Outline**
 1. Clean .fastq files by evaluating quality of phred scores and editing files accordingly
+![](https://www.ebi.ac.uk/training/online/sites/ebi.ac.uk.training.online/files/resize/user/18/Figure20-700x602.png)
 2. 
 
 
