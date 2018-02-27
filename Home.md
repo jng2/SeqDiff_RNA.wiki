@@ -21,4 +21,19 @@ Statistical test results from differential expression analysis and explanation o
 
 **Pipeline Outline**
 1. Clean .fastq files by evaluating quality of phred scores and editing files accordingly
-2.  
+2. 
+
+
+**Schedule**
+
+| Week | Notable Happenings | Jeff | Paulina | Ian |
+| --- | --- | --- | --- | --- |
+| Feb 30 & Mar 1 | repository check Mar 1 | work on wiki, email Dr. Cavanaugh | work on wiki | work on wiki |
+| Mar 6 & 8 | spring break | | | |
+| Mar 13 & 15 | initial group presentation | do stuff | do other stuff | make things |
+| Mar 20 & 22 | repository check Mar 20 | | | |
+| Mar 27 & 29 | progress presentation Mar 29 | | | |
+| Apr 3 & 5 | repository check Apr 5 | | | |
+| Apr 10 & 12 | rough draft application note Apr 10 and progress presentation Apr 12 | | | |
+| Apr 17 & 19 | repository check Apr 19 | | | |
+| Apr 24 & 26 | final presentation, final code, final application note | | | |
