@@ -15,6 +15,10 @@ Statistical test results from differential expression analysis and explanation o
 * insert background on Dr. Cavanaugh's study
 * insert background on differential expression analysis
 
+**Packages**
+* We plan on using Bioconductor to aid in the data analysis
+
+
 **Pipeline Outline**
 1. Clean .fastq files and do further quality control on the data.
 ![](https://www.ebi.ac.uk/training/online/sites/ebi.ac.uk.training.online/files/resize/user/18/Figure20-700x602.png)
