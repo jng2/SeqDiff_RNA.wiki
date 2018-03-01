@@ -1,6 +1,6 @@
 **Goal:**
 
-Build a pipeline for differential gene expression analysis of _Drosophila_ RNA-Seq data with documentation for the Cavanaugh lab, which lacks the programming experience to analyze the data.
+Build a pipeline for differential gene expression analysis of _Drosophila melanogaster_ RNA-Seq data with documentation for the Cavanaugh lab, which lacks the programming experience to analyze the data.
 
 **Input:**
 
@@ -61,12 +61,12 @@ Statistical test results from differential expression analysis and explanation o
 * Testing the assumption that circadian rhythm impacts what genes are expressed
 * Previous analysis performed using Galaxy
     * RNAstar used to align
-    * Used most recent build of _Drosophila melanogaster_ genome, DM6
+    * Used most recent build of _D. melanogaster_ genome, DM6
     * Did not find genes with significant differential expression, we need to look into statistical significance
 * Hopes to find that stress pathways will be upregulated
 * Novagene (sequencing company) did some quality control, but we should do our own quality control as well
     * Variability in first 7-10 base pairs of sequence is always present
-    * _Drosophila_ genome has a GC bias
+    * _D. melanogaster_ genome has a GC bias
     * Sequence duplication present: could hypothetically be due to ribosomal RNA contamination in sample, but unlikely
     * Some k-mers show up more than expected
 * Generally wants to find a few specific genes to follow up on with qPCR analysis 
