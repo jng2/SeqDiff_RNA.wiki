@@ -16,6 +16,7 @@ Statistical test results from differential expression analysis and explanation o
 * insert background on differential expression analysis
 
 **Packages**
+* QC done using Fastqc and cutadapt
 * We plan on using Bioconductor to aid in the data analysis
 * For alignment, we may use STAR:
 https://academic.oup.com/bioinformatics/article/29/1/15/272537
