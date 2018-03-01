@@ -17,7 +17,8 @@ Statistical test results from differential expression analysis and explanation o
 
 **Packages**
 * We plan on using Bioconductor to aid in the data analysis
-* For alignment, we may use STAR
+* For alignment, we may use STAR:
+https://academic.oup.com/bioinformatics/article/29/1/15/272537
 
 
 **Pipeline Outline**
