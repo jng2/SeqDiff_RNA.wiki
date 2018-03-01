@@ -1,6 +1,3 @@
-![](https://davidwolfecom-xt0mxgicgroc.stackpathdns.com/wp-content/uploads/2016/09/jet-lag-FI.jpg)Welcome to the SeqDiff_RNA wiki!
-We're going to do good.
-
 ### RNA-Seq Differential Expression Pipeline
 
 **Goal:**
@@ -17,7 +14,8 @@ Statistical test results from differential expression analysis and explanation o
 
 **Background**
 * read paper provided by Dr. Wheeler
-* 
+* insert background on Dr. Cavanaugh's study
+* insert background on differential expression analysis
 
 **Pipeline Outline**
 1. Clean .fastq files by evaluating quality of phred scores and editing files accordingly
@@ -30,11 +28,46 @@ Statistical test results from differential expression analysis and explanation o
 | Week | Notable Happenings | Jeff | Paulina | Ian |
 | --- | --- | --- | --- | --- |
 | Feb 27 & Mar 1 |meet with Dr. Cavanaugh 1pm Feb 28 and repository check Mar 1 | work on wiki, read Li et al paper, learn about Bioconductor | work on wiki, read Li et al paper, learn about Bioconductor | work on wiki, read Li et al paper, learn about Bioconductor |
-| Mar 6 & 8 | spring break | | | |
-| Mar 13 & 15 | initial group presentation | do stuff | do other stuff | make things |
+| Mar 6 & 8 | spring break | make initial ppt | make initial ppt | make initial ppt |
+| Mar 13 & 15 | initial group presentation | pipeline to clean fastq data | pipeline to clean fastq data | pipeline to clean fastq data |
 | Mar 20 & 22 | repository check Mar 20 | | | |
 | Mar 27 & 29 | progress presentation Mar 29 | | | |
 | Apr 3 & 5 | repository check Apr 5 | | | |
 | Apr 10 & 12 | rough draft application note Apr 10 and progress presentation Apr 12 | | | |
 | Apr 17 & 19 | repository check Apr 19 | | | |
 | Apr 24 & 26 | final presentation, final code, final application note | | | |
+
+
+**Notes from Meeting with Dr. Cavanaugh**
+* Background
+    * Circadian rhythm coordinates behaviors and biological pathways to maximize evolutionary fitness
+    * In humans, social jet lag (going to sleep later on weekends), shift work disorder
+        *Epidemiological negative associations in humans: heart disease, obesity, etc.
+    * Is there something inherently harmful about change in patterns of exposure to light, hard to tell in humans due to confounding factors, so use fruit flies as model
+        * Fruit flies are a good model because there are commonalities between fruit fly and human "body clock" function
+* Experimental Procedure
+    * 2 week
+        * Control: 24 hour day
+        * Jet Lag: 28 hour day
+    * 3 week 
+        * Control: 24 hour day
+        * Jet Lag: 28 hour day
+* Experimental Results  
+    * Premature death in Jet Lag groups, specifically in 3 week grouping
+    * Sequencing done by Novagene
+*Experimental Notes
+    * male and females grouped together because jet lag thought to effect males and females the same way
+    * pooled RNA of multiple individuals in each fastq file
+    * interested into genes as opposed to splice variants (maybe group splice variants together)
+* Testing the assumption that circadian rhythm impacts what genes are expressed
+* Previous analysis performed using Galaxy
+    * RNAstar used to align
+    * Used most recent build of _Drosophila melanogaster_ genome, DM6
+    * Did not find genes with significant differential expression, we need to look into statistical significance
+* Hopes to find that stress pathways will be upregulated
+* Novagene (sequencing company) did some quality control, but we should do our own quality control as well
+    * variability in first 7-10 base pairs of sequence is always present
+    * 
+* generally wants to find a few specific genes to follow up on with qPCR analysis 
+* Output
+    * gene name, fold change, up or down regulation, 
