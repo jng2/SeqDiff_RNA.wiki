@@ -1,5 +1,3 @@
-### RNA-Seq Differential Expression Pipeline
-
 **Goal:**
 
 Build a pipeline for differential gene expression analysis of _Drosophila_ RNA-Seq data with documentation for students in the Cavanaugh lab with little programming experience to use it.
