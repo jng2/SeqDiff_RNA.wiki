@@ -1,6 +1,6 @@
 **Goal:**
 
-Build a pipeline for differential gene expression analysis of _Drosophila_ RNA-Seq data with documentation for students in the Cavanaugh lab with little programming experience to use it.
+Build a pipeline for differential gene expression analysis of _Drosophila_ RNA-Seq data with documentation for the Cavanaugh lab, which lacks the programming experience to analyze the data.
 
 **Input:**
 
@@ -16,7 +16,7 @@ Statistical test results from differential expression analysis and explanation o
 * insert background on differential expression analysis
 
 **Pipeline Outline**
-1. Clean .fastq files by evaluating quality of phred scores and editing files accordingly
+1. Clean .fastq files and do further quality control on the data.
 ![](https://www.ebi.ac.uk/training/online/sites/ebi.ac.uk.training.online/files/resize/user/18/Figure20-700x602.png)
 2. 
 
@@ -46,18 +46,18 @@ Statistical test results from differential expression analysis and explanation o
         * Fruit flies are a good model because there are commonalities between fruit fly and human "body clock" function
 * Experimental Procedure
     * 2 week
-        * Control: 24 hour day
-        * Jet Lag: 28 hour day
+        * Control: 24 hour day (12 hours of light, 12 hours of darkness)
+        * Jet Lag: 28 hour day (14 hours of light, 14 hours of darkness)
     * 3 week 
         * Control: 24 hour day
         * Jet Lag: 28 hour day
 * Experimental Results  
-    * Premature death in Jet Lag groups, specifically in 3 week grouping
-    * Sequencing done by Novagene
+    * Premature death in the Jet Lag groups, specifically beginning at the 3 week time point
+    * Sequencing was done by Novagene
 *Experimental Notes
-    * male and females grouped together because jet lag thought to effect males and females the same way
+    * male and females grouped together because jet lag thought to affect males and females the same way
     * pooled RNA of multiple individuals in each fastq file
-    * interested into genes as opposed to splice variants (maybe group splice variants together)
+    * interested in genes as opposed to splice variants (maybe group splice variants together)
 * Testing the assumption that circadian rhythm impacts what genes are expressed
 * Previous analysis performed using Galaxy
     * RNAstar used to align
