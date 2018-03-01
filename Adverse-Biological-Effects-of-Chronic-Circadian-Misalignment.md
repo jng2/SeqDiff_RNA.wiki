@@ -9,6 +9,7 @@ Epidemiological research has shown that circadian rhythm misalignment has negati
 These negative effects have also been seen in Cardiomyopathic Syrian hamsters.  Penev and colleagues in 1998 induced shifting of a circadian sleep and wake cycle, much like those of a shift worker, and it was seen that the lifespan was reduced by 11% (Penev et al. 1998).
 
 ![](https://d2kwjcq8j5htsz.cloudfront.net/2016/08/16153058/hamster-health-center-2.jpg)
+Image source: https://www.petcha.com/hamster-health-center-part-two/
 
 Source:
 Penev, Plamen D., et al. “Chronic Circadian Desynchronization Decreases the Survival of Animals with Cardiomyopathic Heart Disease.” American Journal of Physiology-Heart and Circulatory Physiology, vol. 275, no. 6, 1998, doi:10.1152/ajpheart.1998.275.6.h2334.
