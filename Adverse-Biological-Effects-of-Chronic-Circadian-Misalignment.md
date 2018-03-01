@@ -7,3 +7,8 @@ In humans, this rhythm can be thrown off in different ways.  One way is called s
 ## What happens when we have circadian rhythm misalignment?
 Epidemiological research has shown that circadian rhythm misalignment has negative effects in humans.  Some examples of these negative effects include a higher risk of heart disease, obesity, and decreased cognitive ability.  
 These negative effects have also been seen in Cardiomyopathic Syrian hamsters.  Penev and colleagues in 1998 induced shifting of a circadian sleep and wake cycle, much like those of a shift worker, and it was seen that the lifespan was reduced by 11% (Penev et al. 1998).
+
+
+
+Source:
+Penev, Plamen D., et al. “Chronic Circadian Desynchronization Decreases the Survival of Animals with Cardiomyopathic Heart Disease.” American Journal of Physiology-Heart and Circulatory Physiology, vol. 275, no. 6, 1998, doi:10.1152/ajpheart.1998.275.6.h2334.
