@@ -34,9 +34,9 @@ https://academic.oup.com/bioinformatics/article/29/1/15/272537
 | Feb 27 & Mar 1 |meet with Dr. Cavanaugh 1pm Feb 28 and repository check Mar 1 | work on wiki, read Li et al paper, learn about Bioconductor | work on wiki, read Li et al paper, learn about Bioconductor | work on wiki, read Li et al paper, learn about Bioconductor |
 | Mar 6 & 8 | spring break | make initial ppt | make initial ppt | make initial ppt |
 | Mar 13 & 15 | initial group presentation Mar 15 | pipeline to clean fastq data | pipeline to clean fastq data | pipeline to clean fastq data |
-| Mar 20 & 22 | repository check Mar 20 | | | |
-| Mar 27 & 29 | progress presentation Mar 29 | | | |
-| Apr 3 & 5 | repository check Apr 5 | | | |
-| Apr 10 & 12 | rough draft application note Apr 10 and progress presentation Apr 12 | | | |
-| Apr 17 & 19 | repository check Apr 19 | | | |
-| Apr 24 & 26 | final presentation, final code, final application note | | | |
+| Mar 20 & 22 | repository check Mar 20 | Align sequences, optimize pipeline | Align sequences, optimize pipeline  | Optimize Pipeline  |
+| Mar 27 & 29 | progress presentation Mar 29 | Optimize further  | Begin analysis if possible | Optimize further |
+| Apr 3 & 5 | repository check Apr 5 | Analyze data | Analyze data|Analyze data |
+| Apr 10 & 12 | rough draft application note Apr 10 and progress presentation Apr 12 | Look up information in Fly Base |Look up information in Fly Base |Look up information in Fly Base |
+| Apr 17 & 19 | repository check Apr 19 | Make publication quality figures|Begin writing final application note | Begin writing final application note|
+| Apr 24 & 26 | final presentation, final code, final application note | Prep presentation and application note |Prep presentation and application note  |Prep presentation and application note  |
