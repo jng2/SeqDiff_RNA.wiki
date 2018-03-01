@@ -38,6 +38,7 @@ Statistical test results from differential expression analysis and explanation o
 | Apr 24 & 26 | final presentation, final code, final application note | | | |
 
 
+
 **Notes from Meeting with Dr. Cavanaugh**
 * Background
     * Circadian rhythm coordinates behaviors and biological pathways to maximize evolutionary fitness
@@ -66,8 +67,13 @@ Statistical test results from differential expression analysis and explanation o
     * Did not find genes with significant differential expression, we need to look into statistical significance
 * Hopes to find that stress pathways will be upregulated
 * Novagene (sequencing company) did some quality control, but we should do our own quality control as well
-    * variability in first 7-10 base pairs of sequence is always present
-    * 
-* generally wants to find a few specific genes to follow up on with qPCR analysis 
+    * Variability in first 7-10 base pairs of sequence is always present
+    * _Drosophila_ genome has a GC bias
+    * Sequence duplication present: could hypothetically be due to ribosomal RNA contamination in sample, but unlikely
+    * Some k-mers show up more than expected
+* Generally wants to find a few specific genes to follow up on with qPCR analysis 
 * Output
-    * gene name, fold change, up or down regulation, 
+    * excel sheet with gene name, fold change, up or down regulation, p-value, statistic, read number, waldman statistic, cg #
+    * flybase has genetic information, information in header should be included in excel sheet for each gene
+* Future direction
+    * find a functional category (eg. stress response) that differentially expressed genes fall into and follow up with future experimentation focused on these genes
