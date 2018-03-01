@@ -27,7 +27,7 @@ Statistical test results from differential expression analysis and explanation o
 | --- | --- | --- | --- | --- |
 | Feb 27 & Mar 1 |meet with Dr. Cavanaugh 1pm Feb 28 and repository check Mar 1 | work on wiki, read Li et al paper, learn about Bioconductor | work on wiki, read Li et al paper, learn about Bioconductor | work on wiki, read Li et al paper, learn about Bioconductor |
 | Mar 6 & 8 | spring break | make initial ppt | make initial ppt | make initial ppt |
-| Mar 13 & 15 | initial group presentation | pipeline to clean fastq data | pipeline to clean fastq data | pipeline to clean fastq data |
+| Mar 13 & 15 | initial group presentation Mar 15 | pipeline to clean fastq data | pipeline to clean fastq data | pipeline to clean fastq data |
 | Mar 20 & 22 | repository check Mar 20 | | | |
 | Mar 27 & 29 | progress presentation Mar 29 | | | |
 | Apr 3 & 5 | repository check Apr 5 | | | |
